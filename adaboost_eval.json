@@ -1,0 +1,60 @@
+{
+  "dataset_rows_raw": 1372,
+  "dataset_rows_duplicates_removed": 24,
+  "dataset_rows_clean": 1348,
+  "train_size": 1078,
+  "test_size": 270,
+  "best_params": {
+    "learning_rate": 1.0,
+    "n_estimators": 200
+  },
+  "cv_f1_score": 0.9979,
+  "accuracy": 0.9963,
+  "precision": 0.9919,
+  "recall": 1.0,
+  "f1_score": 0.9959,
+  "confusion_matrix": [
+    [
+      147,
+      1
+    ],
+    [
+      0,
+      122
+    ]
+  ],
+  "features": [
+    "variance",
+    "skewness",
+    "curtosis",
+    "entropy"
+  ],
+  "feature_importances": {
+    "entropy": 0.0367,
+    "curtosis": 0.2993,
+    "skewness": 0.3077,
+    "variance": 0.3563
+  },
+  "feature_ranges": {
+    "variance": {
+      "min": -7.0421,
+      "max": 6.8248,
+      "median": 0.5187
+    },
+    "skewness": {
+      "min": -13.7731,
+      "max": 12.9516,
+      "median": 2.3342
+    },
+    "curtosis": {
+      "min": -5.2861,
+      "max": 17.9274,
+      "median": 0.6055
+    },
+    "entropy": {
+      "min": -8.5482,
+      "max": 2.4495,
+      "median": -0.5789
+    }
+  }
+}
