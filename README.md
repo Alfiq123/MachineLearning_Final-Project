@@ -60,22 +60,5 @@ Aplikasi web sederhana berbasis **Streamlit** yang mengintegrasikan hasil pemode
 
 ## Tautan
 
-- **URL Aplikasi:** [Isi setelah deploy]
-- **URL GitHub:** [Isi URL repositori GitHub kelompok]
-
----
-
-### Langkah 3: Cara Menjalankan & Melihat Hasilnya
-
-#### Opsi A — Jalankan di Laptopmu Sendiri
-1. Pastikan **Python** sudah terinstall (cek di Terminal/CMD dengan mengetik `python --version`). Kalau belum punya, download dulu dari [python.org/downloads](https://python.org) — saat install **wajib centang `"Add python.exe to PATH"`**!
-2. Buka folder `proyek-uas-ml-a9` di **VS Code** (atau buka CMD/PowerShell lalu masuk ke folder tersebut).
-3. Jalankan 2 perintah ini satu per satu:
-   ```bash
-   pip install -r requirements.txt
-   ```
-   *(tunggu sampai selesai download pustakanya)*, lalu:
-   ```bash
-   streamlit run app.py
-   ```
-4. Browser akan terbuka otomatis dan menampilkan aplikasimu!
+- **URL Aplikasi:** https://github.com/Alfiq123/MachineLearning_Final-Project
+- **URL GitHub:** https://machine-learning-9a.streamlit.app/
